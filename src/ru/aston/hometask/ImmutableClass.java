@@ -11,12 +11,12 @@ public final class ImmutableClass {
         if (name == null) {
             throw new IllegalArgumentException("Name не может быть null");
         }
-        this.mutableClass = new MutableClass(mutableClass);
+        this.mutableClass = mutableClass.clone();
         this.name = name;
     }
 
     public MutableClass getMutableClass() {
-        return new MutableClass(this.mutableClass);
+        return this.mutableClass.clone();
     }
 
     public String getName() {
