@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Иванов Иван",
+    "books": [
+      {"title": "Война и мир",        "author": "Толстой",     "pageCount": 1225, "year": 1869},
+      {"title": "Мастер и Маргарита",  "author": "Булгаков",    "pageCount": 480,  "year": 1967},
+      {"title": "1984",                "author": "Оруэлл",      "pageCount": 328,  "year": 1949},
+      {"title": "Чистый код",          "author": "Мартин",      "pageCount": 464,  "year": 2008},
+      {"title": "Effective Java",      "author": "Блох",        "pageCount": 416,  "year": 2018}
+    ]
+  },
+  {
+    "name": "Петрова Анна",
+    "books": [
+      {"title": "Java. Полное руководство","author": "Шилдт",   "pageCount": 1200, "year": 2018},
+      {"title": "Паттерны проектирования", "author": "Гамма",   "pageCount": 416,  "year": 1994},
+      {"title": "Алгоритмы",               "author": "Кормен",  "pageCount": 1312, "year": 2009},
+      {"title": "Совершенный код",         "author": "Макконнел","pageCount": 914,  "year": 2004},
+      {"title": "Рефакторинг",              "author": "Фаулер",  "pageCount": 431,  "year": 2018}
+    ]
+  },
+  {
+    "name": "Сидоров Пётр",
+    "books": [
+      {"title": "Head First Java",    "author": "Сьерра",   "pageCount": 720, "year": 2005},
+      {"title": "Spring in Action",   "author": "Уоллс",    "pageCount": 576, "year": 2020},
+      {"title": "Clean Architecture", "author": "Мартин",   "pageCount": 432, "year": 2017},
+      {"title": "Мифический чел-к",   "author": "Брукс",    "pageCount": 320, "year": 1975},
+      {"title": "DDD",                "author": "Вернон",   "pageCount": 980, "year": 2013}
+    ]
+  }
+]
